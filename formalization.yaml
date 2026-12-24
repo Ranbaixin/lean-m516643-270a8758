@@ -1,0 +1,134 @@
+{
+  "version": "v0.4",
+  "project": {
+    "name": "A three-forward condition for a four-site Weber inequality",
+    "description": "Let unit vectors x₁ to x₄ in a real inner product space sum to 2pe with e unit. Write hᵢ = ⟨xᵢ,e⟩. Assume 0 ≤ s ≤ p < 1, h₁ ≥ h₂ ≥ h₃ ≥ s, h₃ < 1 and h₄ ≤ 0. If (5/3)(h₁−h₃) + 2(h₂−h₃) + 3‖x₄−h₄e‖ ≤ (−h₄)(1−h₃²), then ‖Σᵢ(xᵢ−se)/‖xᵢ−se‖ − 2(p−s)e‖ ≤ 2s. Taking h₃ ≥ p gives the full segment. Lean establishes the non-strict bound at each permitted parameter. Strictness, examples, the gradient reformulation and configurations beyond these conditions are outside the formal scope.",
+    "authors": [
+      "Ranbaixin"
+    ],
+    "responsible_maintainers": [
+      "Ranbaixin"
+    ],
+    "license": "Apache-2.0"
+  },
+  "classification": {
+    "arxiv": [
+      "math.MG"
+    ],
+    "msc2020": [
+      "52A40"
+    ]
+  },
+  "sources": [
+    {
+      "type": "original-proof",
+      "title": "A three-forward condition for a four-site Weber inequality",
+      "authors": [
+        "Ranbaixin"
+      ],
+      "location": "README.md",
+      "relationship": "other",
+      "note": "An AI-assisted proof developed from project notes. No claim of historical priority is made."
+    },
+    {
+      "type": "web discussion",
+      "relationship": "background",
+      "title": "Directional cocoercivity of a four-point Fermat–Weber functional",
+      "id": "https://mathoverflow.net/questions/516643",
+      "note": "Lean establishes the non-strict bound at each permitted parameter. Strictness, examples, the gradient reformulation and configurations beyond these conditions are outside the formal scope.",
+      "contributors": [
+        {
+          "name": "Paradox",
+          "role": "problem proposer"
+        }
+      ]
+    }
+  ],
+  "related_formalizations": [
+    {
+      "id": "PALOMAR-2026-12-23-000032",
+      "relationship": "other",
+      "location": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-23-000032&version=1",
+      "note": "The earlier endpoint and terminal segment use the original hypotheses. Here the pointwise projection criterion gives the entire segment on a restricted class."
+    },
+    {
+      "id": "https://github.com/Ranbaixin/lean-m516643-c0318e28",
+      "relationship": "other",
+      "location": "https://github.com/Ranbaixin/lean-m516643-c0318e28/commit/f0f02979509feec1c24eced873c537a0498cec21",
+      "note": "The related estimates use antipodal or near-antipodal configurations. The three-forward test has different hypotheses."
+    }
+  ],
+  "status": {
+    "scope": "Let unit vectors x₁ to x₄ in a real inner product space sum to 2pe with e unit. Write hᵢ = ⟨xᵢ,e⟩. Assume 0 ≤ s ≤ p < 1, h₁ ≥ h₂ ≥ h₃ ≥ s, h₃ < 1 and h₄ ≤ 0. If (5/3)(h₁−h₃) + 2(h₂−h₃) + 3‖x₄−h₄e‖ ≤ (−h₄)(1−h₃²), then ‖Σᵢ(xᵢ−se)/‖xᵢ−se‖ − 2(p−s)e‖ ≤ 2s. Taking h₃ ≥ p gives the full segment.",
+    "sorry_count": 0,
+    "sorry_in_definitions": 0,
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "main_results": [
+      {
+        "file": "Solution.lean",
+        "declaration": "CampaignResult.forwardChordEstimate",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json"
+      },
+      {
+        "file": "Solution.lean",
+        "declaration": "CampaignResult.restrictedWeberVector",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json"
+      }
+    ]
+  },
+  "automation": {
+    "methods": [
+      {
+        "method": "agent",
+        "framework": "OpenAI Codex",
+        "models": [
+          "gpt-6.3-astra (max)",
+          "gpt-6.2-sol (high)"
+        ],
+        "tool_setup": "Automated mathematical development, Lean authorship, compilation, and separate agent review.",
+        "prompting_notes": "A dedicated session developed the argument. Codex coordinated the formalization, checked the statements and ran local tests. A different session examined the mathematical scope and exact Lean inputs. The accompanying exposition was edited to separate the formal results from the motivating problem."
+      }
+    ],
+    "notes": "The statement, argument, Lean code, and exposition were prepared with AI assistance. Earlier project notes were also AI-assisted. The human role is project direction and control of publication decisions."
+  },
+  "fidelity": {
+    "divergences": "Lean establishes the non-strict bound at each permitted parameter. Strictness, examples, the gradient reformulation and configurations beyond these conditions are outside the formal scope. Challenge.lean contains comparison templates. All proofs are in Solution.lean."
+  },
+  "review": {
+    "status": "self-assessed",
+    "notes": "The listed targets passed a local six-kernel Comparator replay. A separate automated referee examined the fixed Lean sources and a pre-publication manuscript. Only the stated formal core is included as a verified result. No human peer review or endorsement by a registry is claimed."
+  },
+  "alignment": {
+    "namespace": "CampaignResult",
+    "statements": [
+      {
+        "source": "README.md, Verified declarations, CampaignResult.forwardChordEstimate",
+        "lean": "CampaignResult.forwardChordEstimate",
+        "module": "Solution",
+        "status": "proved"
+      },
+      {
+        "source": "README.md, Verified declarations, CampaignResult.restrictedWeberVector",
+        "lean": "CampaignResult.restrictedWeberVector",
+        "module": "Solution",
+        "status": "proved"
+      }
+    ]
+  }
+}
